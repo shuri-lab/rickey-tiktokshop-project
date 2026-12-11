@@ -16,7 +16,7 @@ Everything for Rickey's TikTok Shop offers in one place: the live Offer 1 sales 
 Total value $201, today $27. Order bump at checkout: The Starter Product List, $17. Guarantee: do the 30-day challenge, post every day, and if there's no sale within 90 days, full refund.
 
 ### How the buttons work (for the Stripe setup)
-- Every "GET INSTANT ACCESS · $27" button, the sticky bar included, goes straight to the checkout: `https://davidhsai.com/headstart-checkout` (v1.1, Nov 24). To change the checkout address, replace it in every file that uses it.
+- Every "GET INSTANT ACCESS · $27" button, the sticky bar included, goes straight to the checkout: `https://gametapehq.com/headstart-checkout` (v1.1, Nov 24). To change the checkout address, replace it in every file that uses it.
 - The $17 Starter Product List is shown on the page as "Add at checkout for $17", so it should be the order bump in the checkout.
 - A sticky "Instant access · $27" bar appears on phones after the hero and hides while the offer stack is on screen.
 
@@ -40,7 +40,7 @@ Game Tape: red `#D30805`, black `#101017`, white. Page fonts: Poppins (headings)
 
 ## GoHighLevel funnel (live, Nov 20 2026)
 
-Funnel "Rickey · TikTok Shop Headstart" in the Hot Pursuit LLC sub-account, on davidhsai.com:
+Funnel "Rickey · TikTok Shop Headstart" in the Hot Pursuit LLC sub-account, on gametapehq.com:
 
 | Step | URL | How it's built |
 |---|---|---|
